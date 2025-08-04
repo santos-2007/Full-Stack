@@ -1,0 +1,28 @@
+#prueba{
+    border:solid 2px crimson;
+}
+
+#aside{
+    border:solid 2px darkred;
+
+}
+
+#p1{
+    border:solid 2px red;
+}
+
+#nav{
+    border:solid 2px red;
+}
+
+#articlemain{
+    border:solid 3px orange;   
+}
+
+#sectionmain{
+    border:solid 3px orange;
+}
+
+#foot{
+    border:solid 3px rgb(216, 145, 58);
+}
